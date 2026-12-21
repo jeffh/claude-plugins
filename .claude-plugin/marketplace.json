@@ -52,6 +52,17 @@
       }
     },
     {
+      "name": "sdlc",
+      "description": "Unsupervised software delivery workflows: full-send (ship a feature to a merged PR), full-stop (ship to a merge-ready PR without merging), and council (multi-model review rounds)",
+      "source": "./sdlc",
+      "category": "development",
+      "version": "2026-12-21",
+      "author": {
+        "name": "Jeff Hui",
+        "email": "jeff@jeffhui.net"
+      }
+    },
+    {
       "name": "gh",
       "description": "GitHub CLI operations and repository management",
       "source": "./gh",

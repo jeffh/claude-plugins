@@ -63,6 +63,15 @@ Jujutsu (jj) version control commands for streamlined workflows. Provides 3 slas
 - **Commands:** `/commit`, `/rebase`, `/create_prs`
 - **Features:** Atomic commits, automatic rebasing, stack-aware PR creation with visualization
 
+### sdlc
+
+Skills for running software delivery end to end without supervision.
+
+**Quick Overview:**
+- **`/sdlc:full-send <feature>`:** build, verify, open a PR, get CI green, verify on the preview, and merge when confidence is high
+- **`/sdlc:full-stop <feature>`:** the same flow, but stops at a merge-ready PR for you to merge
+- **`/sdlc:council [rounds=N] <material>`:** independent feedback from Gemini, Opus, and GPT reviewers over several rounds, applied by the parent agent
+
 ## Workflow Examples
 
 ### Complete Feature Development
