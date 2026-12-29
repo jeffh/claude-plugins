@@ -55,7 +55,7 @@ Implement in the repo's style with tests that fail without the change. Use `buil
 Then run, in order, on the uncommitted diff:
 
 1. **Simplify** (below).
-2. Codex review (`gpt-6.2-sol`, effort high), given the intent and diff, report-only: `delegate_task` to Codex with `role: "review"`, else `codex:review --model gpt-6.2-sol --effort high`. Apply findings you agree with.
+2. Codex review (`gpt-6.3-astra`, effort high), given the intent and diff, report-only: `delegate_task` to Codex with `role: "review"`, else `codex:review --model gpt-6.3-astra --effort high`. Apply findings you agree with.
 
 If Codex is unavailable (not in `orchestrator_capabilities`, skill/CLI missing, or errors), run **Review** instead; note the fallback and cause in the PR, step 9 comment, and summary.
 
@@ -96,7 +96,7 @@ Use the repo's template, else:
 ## Verification
 ### Local
 - [x] Simplify pass: <changes>
-- [x] Codex review (gpt-6.2-sol, high), or Review fallback and why: <fixed; left and why>
+- [x] Codex review (gpt-6.3-astra, high), or Review fallback and why: <fixed; left and why>
 - [x] `<command>`: exit 0, <summary>
 - [x] <requirement>: <did and saw>
   ![<state shown>](./<file>.png)

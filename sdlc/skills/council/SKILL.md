@@ -15,7 +15,7 @@ Get independent feedback from three frontier models, apply it, and repeat for se
 | --- | --- | --- | --- |
 | Gemini 4 Neon High | `antigravity` | `gemini-4-neon` | `{"thought_level": "high"}` |
 | Opus 5.5 High | `claudeAgent` | `claude-opus-5-5` | `{"effort": "high"}` |
-| GPT 6.2 Sol High | `codex` | `gpt-6.2-sol` | `{"reasoningEffort": "high"}` |
+| GPT 6.3 Astra High | `codex` | `gpt-6.3-astra` | `{"reasoningEffort": "high"}` |
 
 ## Rounds
 
